@@ -24,10 +24,12 @@
 
 </div>
 
-This is the official repository of **Spotting tell-tale visual artifacts in face swapping  videos: strengths and pitfalls of CNN detectors**, presented at **IWBF2025** and available on [IEEE Xplore](https://ieeexplore.ieee.org/document/11113429).
+This is the official repository of our paper: 
 > **Spotting Tell-Tale Visual Artifacts in Face Swapping Videos: Strengths and Pitfalls of CNN Detectors**  
-> *Riccardo Ziglio, , Cecilia Pasquini, Silvio Ranise*  
+> *Riccardo Ziglio, Cecilia Pasquini, Silvio Ranise*  
 > 2025 13th International Workshop on Biometrics and Forensics (IWBF), Munich, Germany, 2025, pp. 01-06, doi: 10.1109/IWBF63717.2025.11113429.
+
+Published on [IEEE Xplore](https://ieeexplore.ieee.org/document/11113429).
 
 The trained models are available at the following [OneDrive folder](https://fbk-my.sharepoint.com/:u:/g/personal/rziglio_fbk_eu/EQRaaxFKzIFApj2GwHUot98BL3LuY9rlyiJgJXYFmoQm-Q?e=xeI3Hk).
 
